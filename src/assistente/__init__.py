@@ -1,1 +1,1 @@
-﻿"""Assistente RAG do regulamento acadêmico."""
+"""Assistente RAG do regulamento acadêmico."""
